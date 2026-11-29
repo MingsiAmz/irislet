@@ -141,7 +141,6 @@ onMounted(async () => {
 
 	await listen("opened-file", (e) => openPath(e.payload));
 
-	// Tauri v2 拖拽事件：tauri://drag-enter / drag-over / drag-drop / drag-leave
 	await getCurrentWebview().onDragDropEvent((e) => {
 		const payload = e.payload;
 		if (payload.type === "enter" || payload.type === "over") {
