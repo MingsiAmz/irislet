@@ -226,7 +226,7 @@ onMounted(async () => {
 #side-menu button {
 	appearance: none;
 	border: none;
-	cursor: pointer;
+	 ursor: pointer;
 	padding: 9px 12px;
 	border-radius: 8px;
 	font-size: 13px;
