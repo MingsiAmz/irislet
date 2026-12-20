@@ -69,9 +69,6 @@ body {
 	background: var(--bg, #f6f7f9);
 	color: var(--text, #1f2430);
 	font-family: var(--font);
-	transition:
-		background 0.25s ease,
-		color 0.25s ease;
 }
 
 ::-webkit-scrollbar {
