@@ -376,7 +376,35 @@ onMounted(async () => {
 	transform: translate(-10%, -50%);
 }
 
+#setting {
+	position: fixed;
+	left: 24px;
+	bottom: 24px;
+	z-index: 100;
+	width: 40px;
+	height: 40px;
+	padding: 0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-size: 16px;
+	line-height: 1;
+	cursor: pointer;
+	color: var(--text);
+	background: var(--bg-elevated);
+	border: 1px solid var(--border);
+	border-radius: 50%;
+	box-shadow: var(--shadow);
+	transition:
+		transform 0.15s ease,
+		background 0.25s ease,
+		box-shadow 0.15s ease;
+	opacity: 0.1;
+	transform: scale(0.5) translate(-80%, 80%);
+}
+
 .theme-btn {
+    display: none;
 	position: fixed;
 	left: 24px;
 	bottom: 24px;
