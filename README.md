@@ -25,7 +25,6 @@
 | 项目信息 | 值 |
 | --- | --- |
 | 应用名 | irislet |
-| 版本 | 1.0.0 |
 | 应用标识 | `com.mingsiamz.irislet` |
 | 许可证 | MIT |
 | 仓库 | [github.com/MingsiAmz/irislet](https://github.com/MingsiAmz/irislet) |

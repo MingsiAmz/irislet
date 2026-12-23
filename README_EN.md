@@ -27,7 +27,6 @@
 | Meta | Value |
 | --- | --- |
 | App name | irislet |
-| Version | 1.0.0 |
 | Identifier | `com.mingsiamz.irislet` |
 | License | MIT |
 | Repository | [github.com/MingsiAmz/irislet](https://github.com/MingsiAmz/irislet) |
